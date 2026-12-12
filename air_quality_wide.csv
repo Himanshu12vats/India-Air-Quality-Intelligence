@@ -1,0 +1,578 @@
+state,city,station,CO,NH3,NO2,OZONE,PM10,PM2.5,SO2
+Andhra Pradesh,Amaravati,"Secretariat, Amaravati - APPCB",20.0,4.0,28.0,25.0,70.0,18.0,2.0
+Andhra Pradesh,Anantapur,"Gulzarpet, Anantapur - APPCB",30.0,5.0,20.0,47.0,58.0,52.0,14.0
+Andhra Pradesh,Chittoor,"Gangineni Cheruvu, Chittoor - APPCB",20.0,8.0,27.0,37.0,58.0,56.0,21.0
+Andhra Pradesh,Eluru,"District Court, Eluru - APPCB",19.0,4.0,24.0,39.0,62.0,57.0,13.0
+Andhra Pradesh,Guntur,"Rajendra Nagar North, Guntur - APPCB",24.0,7.0,44.0,39.0,67.0,58.0,16.0
+Andhra Pradesh,Kadapa,"Yerramukkapalli, Kadapa - APPCB",36.0,,,58.0,,,
+Andhra Pradesh,Kakinada,"Rama Rao Peta, Kakinada - APPCB",8.0,5.0,31.0,11.0,63.0,65.0,20.0
+Andhra Pradesh,Kurnool,"Sita Rama Nagar, Kurnool - APPCB",20.0,6.0,49.0,9.0,40.0,43.0,11.0
+Andhra Pradesh,Machilipatnam,"Srinivas Nagar Colony, Machilipatnam - APPCB",26.0,4.0,23.0,43.0,73.0,66.0,16.0
+Andhra Pradesh,Nellore,"Ambedkar Nagar, Nellore - APPCB",38.0,7.0,25.0,54.0,52.0,57.0,6.0
+Andhra Pradesh,Ongole,"Jakrama Nagar, Ongole - APPCB",19.0,6.0,20.0,16.0,58.0,57.0,14.0
+Andhra Pradesh,Rajamahendravaram,"Anand Kala Kshetram, Rajamahendravaram - APPCB",40.0,4.0,18.0,35.0,44.0,27.0,9.0
+Andhra Pradesh,Srikakulam,"Chinna Bharatham Colony, Srikakulam - APPCB",40.0,8.0,35.0,39.0,79.0,78.0,13.0
+Andhra Pradesh,Tirumala,"Toll Gate, Tirumala - APPCB",24.0,2.0,45.0,18.0,27.0,11.0,2.0
+Andhra Pradesh,Tirupati,"Vaikuntapuram, Tirupati - APPCB",19.0,,,26.0,,,
+Andhra Pradesh,Vijayawada,"HB Colony, Vijayawada - APPCB",27.0,4.0,24.0,35.0,83.0,77.0,13.0
+Andhra Pradesh,Vijayawada,"Rajiv Gandhi Park, Vijayawada - APPCB",36.0,5.0,34.0,45.0,45.0,44.0,14.0
+Andhra Pradesh,Vijayawada,"Rajiv Nagar, Vijayawada - APPCB",30.0,4.0,24.0,45.0,69.0,65.0,14.0
+Andhra Pradesh,Visakhapatnam,"GVM Corporation, Visakhapatnam - APPCB",13.0,3.0,29.0,29.0,38.0,16.0,4.0
+Andhra Pradesh,Visakhapatnam,"Kailasapuram, Visakhapatnam-Port Authority",,1.0,13.0,19.0,21.0,18.0,25.0
+Andhra Pradesh,Visakhapatnam,"Malkapuram, Visakhapatnam-Port Authority",,0.0,24.0,,23.0,19.0,48.0
+Andhra Pradesh,Visakhapatnam,"Pandurangapuram, Visakhapatnam-APPCB",,0.0,35.0,3.0,19.0,15.0,26.0
+Arunachal Pradesh,Naharlagun,"Naharlagun, Naharlagun - APSPCB",10.0,1.0,9.0,7.0,59.0,53.0,12.0
+Assam,Byrnihat,"Central Academy for SFS, Byrnihat - PCBA",56.0,4.0,7.0,17.0,33.0,35.0,32.0
+Assam,Guwahati,"IITG, Guwahati - PCBA",75.0,1.0,1.0,12.0,,,35.0
+Assam,Guwahati,"LGBI Airport, Guwahati - PCBA",22.0,4.0,14.0,14.0,53.0,72.0,9.0
+Assam,Guwahati,"Pan Bazaar, Guwahati - PCBA",12.0,1.0,2.0,14.0,,,61.0
+Assam,Guwahati,"Railway Colony, Guwahati - PCBA",19.0,1.0,,24.0,46.0,60.0,12.0
+Assam,Nagaon,"Christianpatty, Nagaon - PCBA",23.0,4.0,1.0,12.0,57.0,64.0,13.0
+Assam,Nalbari,"Bata Chowk, Nalbari - PCBA",22.0,6.0,15.0,19.0,40.0,48.0,8.0
+Assam,Silchar,"Tarapur, Silchar - PCBA",42.0,1.0,20.0,3.0,43.0,33.0,6.0
+Assam,Sivasagar,"Girls College, Sivasagar - PCBA",14.0,3.0,16.0,49.0,30.0,26.0,7.0
+Bihar,Araria,"Kharahiya Basti, Araria - BSPCB",25.0,4.0,14.0,14.0,143.0,149.0,17.0
+Bihar,Arrah,"New DM Office, Arrah - BSPCB",51.0,2.0,7.0,10.0,107.0,113.0,5.0
+Bihar,Aurangabad,"Gurdeo Nagar, Aurangabad - BSPCB",15.0,2.0,7.0,63.0,102.0,83.0,17.0
+Bihar,Begusarai,"Lohiyanagar, Begusarai - BSPCB",39.0,3.0,10.0,39.0,77.0,51.0,10.0
+Bihar,Bettiah,"Kamalnath Nagar, Bettiah - BSPCB",31.0,3.0,28.0,17.0,126.0,175.0,17.0
+Bihar,Bhagalpur,"DM Office_Kachari Chowk, Bhagalpur - BSPCB",57.0,4.0,21.0,29.0,66.0,72.0,22.0
+Bihar,Bhagalpur,"Mayaganj, Bhagalpur - BSPCB",10.0,4.0,5.0,5.0,,88.0,64.0
+Bihar,Bihar Sharif,"D M Colony, Bihar Sharif - BSPCB",6.0,3.0,9.0,2.0,48.0,53.0,7.0
+Bihar,Buxar,"Charitra Van, Buxar - BSPCB",24.0,3.0,10.0,79.0,93.0,108.0,29.0
+Bihar,Chhapra,"Darshan Nagar, Chhapra - BSPCB",80.0,0.0,2.0,27.0,119.0,97.0,20.0
+Bihar,Darbhanga,"Town Hall - Lal Bagh, Darbhanga - BSPCB",34.0,0.0,21.0,94.0,139.0,169.0,
+Bihar,Gaya,"Collectorate, Gaya - BSPCB",11.0,,9.0,28.0,,106.0,7.0
+Bihar,Gaya,"Kareemganj, Gaya - BSPCB",35.0,1.0,4.0,25.0,163.0,90.0,44.0
+Bihar,Gaya,"SFTI Kusdihra, Gaya - BSPCB",31.0,8.0,33.0,60.0,72.0,72.0,8.0
+Bihar,Gopalganj,"Samrat Ashok Nagar, Gopalganj-BSPCB",64.0,15.0,37.0,46.0,83.0,102.0,3.0
+Bihar,Hajipur,"Industrial Area, Hajipur - BSPCB",25.0,10.0,31.0,69.0,114.0,215.0,13.0
+Bihar,Jamui,"DFO Office Campus , Jamui - BSPCB",61.0,3.0,22.0,128.0,70.0,63.0,10.0
+Bihar,Katihar,"Mirchaibari, Katihar - BSPCB",74.0,1.0,9.0,11.0,95.0,55.0,22.0
+Bihar,Kishanganj,"SDM Office_Khagra, Kishanganj - BSPCB",41.0,3.0,8.0,33.0,40.0,49.0,8.0
+Bihar,Kiul,"Forest Office , Kiul - BSPCB",39.0,7.0,26.0,75.0,263.0,229.0,5.0
+Bihar,Madhubani,"Bhoop Narayan Singh Colony, Madhubani - BSPCB",41.0,14.0,1.0,2.0,157.0,189.0,11.0
+Bihar,Manguraha,"Forest Rest House, Manguraha - BSPCB",34.0,1.0,1.0,28.0,75.0,101.0,17.0
+Bihar,Motihari,"Gandak Colony, Motihari - BSPCB",20.0,1.0,4.0,56.0,127.0,146.0,3.0
+Bihar,Munger,"Town Hall, Munger - BSPCB",42.0,3.0,15.0,32.0,97.0,45.0,47.0
+Bihar,Muzaffarpur,"Buddha Colony, Muzaffarpur - BSPCB",30.0,10.0,56.0,49.0,123.0,220.0,11.0
+Bihar,Muzaffarpur,"MIT-Daudpur Kothi, Muzaffarpur - BSPCB",19.0,1.0,4.0,59.0,91.0,108.0,15.0
+Bihar,Muzaffarpur,"Muzaffarpur Collectorate, Muzaffarpur - BSPCB",30.0,,4.0,29.0,,82.0,5.0
+Bihar,Patna,"DRM Office Danapur, Patna - BSPCB",40.0,3.0,20.0,43.0,111.0,98.0,7.0
+Bihar,Patna,"Govt. High School Shikarpur, Patna - BSPCB",23.0,8.0,14.0,10.0,134.0,58.0,10.0
+Bihar,Patna,"IGSC Planetarium Complex, Patna - BSPCB",10.0,,4.0,37.0,,118.0,15.0
+Bihar,Patna,"Muradpur, Patna - BSPCB",16.0,4.0,13.0,69.0,146.0,147.0,12.0
+Bihar,Patna,"Rajbansi Nagar, Patna - BSPCB",40.0,7.0,34.0,85.0,138.0,214.0,10.0
+Bihar,Patna,"Samanpura, Patna - BSPCB",44.0,8.0,5.0,69.0,84.0,88.0,4.0
+Bihar,Purnia,"Mariam Nagar, Purnia - BSPCB",71.0,4.0,18.0,17.0,79.0,50.0,20.0
+Bihar,Rajgir,"Dangi Tola, Rajgir - BSPCB",42.0,3.0,14.0,6.0,45.0,58.0,3.0
+Bihar,Ramgarh,"Jandaha Magrahi, Ramgarh-BSPCB",38.0,1.0,18.0,78.0,87.0,75.0,19.0
+Bihar,Saharsa,"Police Line, Saharsa - BSPCB",35.0,4.0,7.0,10.0,126.0,52.0,15.0
+Bihar,Samastipur,"DM Office_Kasipur, Samastipur - BSPCB",28.0,1.0,8.0,6.0,50.0,42.0,13.0
+Bihar,Sasaram,"Dada Peer, Sasaram - BSPCB",16.0,2.0,7.0,4.0,45.0,33.0,6.0
+Bihar,Sitamarhi,"Dumra, Sitamardhi - BSPCB",76.0,11.0,32.0,69.0,130.0,111.0,11.0
+Bihar,Siwan,"Chitragupta Nagar, Siwan - BSPCB",73.0,,,8.0,,,
+Chandigarh,Chandigarh,"Sector 22, Chandigarh - CPCC",56.0,19.0,70.0,94.0,96.0,106.0,7.0
+Chandigarh,Chandigarh,"Sector-25, Chandigarh - CPCC",21.0,6.0,45.0,39.0,131.0,94.0,5.0
+Chandigarh,Chandigarh,"Sector-53, Chandigarh - CPCC",29.0,3.0,48.0,53.0,89.0,87.0,6.0
+Chhattisgarh,Bhilai,"32Bungalows, Bhilai - CECB",27.0,4.0,27.0,19.0,42.0,41.0,10.0
+Chhattisgarh,Bhilai,"Civic Center, Bhilai - Bhilai Steel Plant",20.0,1.0,16.0,12.0,50.0,31.0,10.0
+Chhattisgarh,Bhilai,"Hathkhoj, Bhilai - CECB",14.0,4.0,25.0,4.0,59.0,59.0,11.0
+Chhattisgarh,Bilaspur,"Mangala, Bilaspur - NTPC",27.0,,23.0,,61.0,58.0,15.0
+Chhattisgarh,Chhal,"Nawapara SECL Colony, Chhal - CECB",22.0,2.0,8.0,68.0,45.0,34.0,11.0
+Chhattisgarh,Korba,"Rampur, Korba - CECB",18.0,2.0,25.0,43.0,39.0,26.0,7.0
+Chhattisgarh,Korba,"Urja Nagar, Korba - CECB",21.0,1.0,13.0,15.0,40.0,28.0,
+Chhattisgarh,Kunjemura,"OP Jindal School, Kunjemura - CECB",24.0,2.0,19.0,22.0,68.0,36.0,15.0
+Chhattisgarh,Milupara,"Govt. Higher Secondary School, Milupara - CECB",9.0,,,72.0,,,
+Chhattisgarh,Raipur,"AIIMS, Raipur - CECB",37.0,2.0,12.0,9.0,84.0,14.0,5.0
+Chhattisgarh,Raipur,"Bhatagaon New ISBT, Raipur - CECB",27.0,3.0,17.0,5.0,85.0,35.0,13.0
+Chhattisgarh,Raipur,"Krishak Nagar, Raipur - CECB",25.0,2.0,14.0,6.0,69.0,55.0,8.0
+Chhattisgarh,Raipur,"Siltara Phase-II, Raipur - CECB",7.0,2.0,28.0,1.0,122.0,57.0,1.0
+Chhattisgarh,Tumidih,"OP Jindal Industrial Park, Tumidih - CECB",21.0,2.0,46.0,25.0,61.0,47.0,6.0
+Delhi,Delhi,"Alipur, Delhi - DPCC",48.0,11.0,43.0,25.0,149.0,210.0,9.0
+Delhi,Delhi,"Anand Vihar, Delhi - DPCC",33.0,4.0,44.0,18.0,185.0,221.0,36.0
+Delhi,Delhi,"Ashok Vihar, Delhi - DPCC",71.0,11.0,48.0,41.0,148.0,190.0,28.0
+Delhi,Delhi,"Aya Nagar, Delhi - IITM",30.0,,29.0,94.0,160.0,259.0,
+Delhi,Delhi,"Badarpur, Delhi-DPCC",113.0,16.0,32.0,70.0,129.0,164.0,7.0
+Delhi,Delhi,"Bawana, Delhi - DPCC",68.0,6.0,26.0,30.0,151.0,243.0,22.0
+Delhi,Delhi,"Burari Crossing, Delhi - IITM",24.0,,35.0,37.0,216.0,295.0,
+Delhi,Delhi,"Burari, Delhi-DPCC",22.0,7.0,53.0,51.0,178.0,242.0,
+Delhi,Delhi,"CRRI Mathura Road, Delhi - IITM",17.0,,48.0,54.0,208.0,298.0,
+Delhi,Delhi,"Cantonment Area, Delhi - DPCC",1.0,8.0,46.0,11.0,180.0,346.0,9.0
+Delhi,Delhi,"Chandni Chowk, Delhi - IITM",,6.0,22.0,17.0,200.0,256.0,21.0
+Delhi,Delhi,"Chhawla, Delhi-DPCC",44.0,7.0,21.0,36.0,199.0,240.0,7.0
+Delhi,Delhi,"Commonwealth Sports Complex, Delhi - DPCC",37.0,5.0,64.0,108.0,196.0,298.0,11.0
+Delhi,Delhi,"DTU, Delhi - CPCB",28.0,8.0,29.0,22.0,188.0,312.0,31.0
+Delhi,Delhi,"Dr. Karni Singh Shooting Range, Delhi - DPCC",39.0,7.0,63.0,63.0,135.0,203.0,16.0
+Delhi,Delhi,"Dwarka-Sector 8, Delhi - DPCC",51.0,6.0,69.0,33.0,137.0,189.0,13.0
+Delhi,Delhi,"Ghoga, Delhi-DPCC",37.0,12.0,40.0,78.0,224.0,131.0,13.0
+Delhi,Delhi,"Ghummanhera, Delhi-DPCC",79.0,16.0,69.0,28.0,194.0,201.0,4.0
+Delhi,Delhi,"IGI Airport (T3), Delhi - IITM",30.0,,82.0,53.0,185.0,141.0,
+Delhi,Delhi,"IGNOU_Maidan Garhi, Delhi - DPCC",50.0,2.0,33.0,88.0,191.0,297.0,7.0
+Delhi,Delhi,"IHBAS, Dilshad Garden, Delhi - CPCB",35.0,4.0,27.0,20.0,127.0,186.0,9.0
+Delhi,Delhi,"IIT Delhi, Delhi - IITM",18.0,,39.0,41.0,166.0,274.0,
+Delhi,Delhi,"IMD Lodhi Road, Delhi - IITM",37.0,,33.0,85.0,150.0,133.0,
+Delhi,Delhi,"ITO, Delhi - CPCB",117.0,6.0,52.0,106.0,160.0,290.0,33.0
+Delhi,Delhi,"JNU, Delhi - DPCC",53.0,5.0,39.0,26.0,152.0,251.0,2.0
+Delhi,Delhi,"Jahangirpuri, Delhi - DPCC",44.0,8.0,73.0,47.0,158.0,236.0,26.0
+Delhi,Delhi,"Jawaharlal Nehru Stadium, Delhi - DPCC",55.0,14.0,22.0,51.0,134.0,204.0,28.0
+Delhi,Delhi,"Jharoda Kalan, Delhi-DPCC",36.0,15.0,24.0,47.0,169.0,22.0,5.0
+Delhi,Delhi,"Karala, Delhi-DPCC",13.0,15.0,75.0,31.0,129.0,201.0,18.0
+Delhi,Delhi,"Lodhi Road, Delhi - IITM",,,116.0,,153.0,211.0,26.0
+Delhi,Delhi,"Maidan Garhi, Delhi-DPCC",45.0,3.0,20.0,120.0,133.0,207.0,7.0
+Delhi,Delhi,"Major Dhyan Chand National Stadium, Delhi - DPCC",53.0,9.0,24.0,24.0,133.0,171.0,13.0
+Delhi,Delhi,"Mandir Marg, Delhi - DPCC",26.0,6.0,17.0,64.0,125.0,189.0,28.0
+Delhi,Delhi,"Mundka, Delhi - DPCC",49.0,4.0,69.0,18.0,174.0,260.0,9.0
+Delhi,Delhi,"NIH Narela, Delhi - DPCC",121.0,4.0,44.0,89.0,132.0,240.0,11.0
+Delhi,Delhi,"NSIT Dwarka, Delhi - CPCB",53.0,7.0,60.0,56.0,161.0,94.0,13.0
+Delhi,Delhi,"NSUT Jaffarpur, Delhi - DPCC",43.0,6.0,36.0,99.0,168.0,301.0,7.0
+Delhi,Delhi,"Najafgarh, Delhi - DPCC",22.0,7.0,65.0,53.0,110.0,164.0,12.0
+Delhi,Delhi,"Nangloi, Delhi-DPCC",131.0,6.0,84.0,30.0,166.0,184.0,13.0
+Delhi,Delhi,"Narela, Delhi - DPCC",55.0,2.0,8.0,11.0,143.0,211.0,7.0
+Delhi,Delhi,"Nehru Nagar, Delhi - DPCC",37.0,8.0,59.0,44.0,154.0,240.0,12.0
+Delhi,Delhi,"North Campus, DU, Delhi - IITM",34.0,,68.0,147.0,201.0,302.0,
+Delhi,Delhi,"Okhla Phase-2, Delhi - DPCC",31.0,7.0,61.0,45.0,131.0,165.0,12.0
+Delhi,Delhi,"Patparganj, Delhi - DPCC",66.0,8.0,78.0,49.0,138.0,171.0,11.0
+Delhi,Delhi,"Punjabi Bagh, Delhi - DPCC",56.0,6.0,46.0,53.0,153.0,257.0,38.0
+Delhi,Delhi,"Pusa, Delhi - DPCC",99.0,12.0,45.0,19.0,153.0,200.0,13.0
+Delhi,Delhi,"Pusa, Delhi - IITM",24.0,,55.0,89.0,187.0,,
+Delhi,Delhi,"R K Puram, Delhi - DPCC",50.0,,,47.0,,,
+Delhi,Delhi,"Rohini, Delhi - DPCC",67.0,10.0,48.0,32.0,142.0,219.0,34.0
+Delhi,Delhi,"Shadipur, Delhi - CPCB",27.0,8.0,123.0,61.0,214.0,246.0,12.0
+Delhi,Delhi,"Sirifort, Delhi - CPCB",43.0,9.0,46.0,8.0,219.0,311.0,19.0
+Delhi,Delhi,"Sonia Vihar, Delhi - DPCC",70.0,8.0,70.0,33.0,139.0,222.0,13.0
+Delhi,Delhi,"Sri Aurobindo Marg, Delhi - DPCC",46.0,5.0,54.0,42.0,142.0,180.0,13.0
+Delhi,Delhi,"Talkatora Garden, Delhi - DPCC",24.0,5.0,21.0,10.0,205.0,299.0,4.0
+Delhi,Delhi,"Tikri Kalan, Delhi-DPCC",40.0,5.0,66.0,149.0,202.0,188.0,11.0
+Delhi,Delhi,"Uttam Nagar, Delhi-DPCC",26.0,9.0,24.0,138.0,125.0,199.0,4.0
+Delhi,Delhi,"Vasundhara Enclave, Delhi - DPCC",74.0,7.0,44.0,15.0,168.0,116.0,9.0
+Delhi,Delhi,"Vivek Vihar, Delhi - DPCC",61.0,9.0,54.0,29.0,148.0,231.0,12.0
+Delhi,Delhi,"Wazirpur, Delhi - DPCC",60.0,6.0,78.0,36.0,168.0,219.0,14.0
+Gujarat,Ahmedabad,"Chandkheda, Ahmedabad - IITM",27.0,5.0,46.0,40.0,106.0,83.0,18.0
+Gujarat,Ahmedabad,"Gyaspur, Ahmedabad - IITM",49.0,9.0,46.0,17.0,128.0,87.0,44.0
+Gujarat,Ahmedabad,"Maninagar, Ahmedabad - GPCB",32.0,,35.0,61.0,104.0,94.0,45.0
+Gujarat,Ahmedabad,"Raikhad, Ahmedabad - IITM",51.0,14.0,88.0,26.0,91.0,56.0,25.0
+Gujarat,Ahmedabad,"Rakhial, Ahmedabad - IITM",18.0,12.0,129.0,35.0,113.0,53.0,22.0
+Gujarat,Ahmedabad,"SAC ISRO Bopal, Ahmedabad - IITM",12.0,2.0,26.0,30.0,109.0,101.0,4.0
+Gujarat,Ahmedabad,"SAC ISRO Satellite, Ahmedabad - IITM",34.0,5.0,42.0,34.0,100.0,62.0,6.0
+Gujarat,Ahmedabad,"SVPI Airport Hansol, Ahmedabad - IITM",16.0,7.0,47.0,40.0,145.0,83.0,14.0
+Gujarat,Ankleshwar,"GIDC, Ankleshwar - GPCB",61.0,4.0,22.0,28.0,145.0,117.0,21.0
+Gujarat,Bhavnagar,"Vidhyanagar, Bhavnagar - Nexteng Enviro",80.0,7.0,56.0,78.0,119.0,132.0,10.0
+Gujarat,Gandhinagar,"GIFT City, Gandhinagar - IITM",18.0,5.0,55.0,51.0,124.0,60.0,7.0
+Gujarat,Gandhinagar,"IIPHG Lekawada, Gandhinagar - IITM",23.0,11.0,38.0,27.0,100.0,82.0,2.0
+Gujarat,Gandhinagar,"Sector-10, Gandhinagar - GPCB",32.0,1.0,12.0,,113.0,106.0,7.0
+Gujarat,Mehsana,"Sadanand Nagar, Mehsana - Nexteng Enviro",50.0,1.0,18.0,24.0,79.0,82.0,24.0
+Gujarat,Nandesari,"GIDC, Nandesari - Nandesari Ind. Association",18.0,,50.0,,59.0,56.0,8.0
+Gujarat,Rajkot,"Mavdi, Rajkot - Nexteng Enviro",46.0,4.0,63.0,25.0,102.0,90.0,8.0
+Gujarat,Surat,"Katargam, Surat - Nexteng Enviro",44.0,2.0,48.0,101.0,93.0,61.0,51.0
+Gujarat,Surat,"Science Center, Surat - SMC",89.0,,4.0,,101.0,99.0,21.0
+Gujarat,Vadodara,"Bapunagar, Vadodara - Nexteng Enviro",94.0,5.0,16.0,8.0,68.0,83.0,11.0
+Gujarat,Vapi,"Phase-1 GIDC, Vapi - GPCB",,3.0,17.0,16.0,78.0,78.0,20.0
+Gujarat,Vatva,"Phase-4 GIDC, Vatva - GPCB",31.0,5.0,27.0,23.0,115.0,115.0,24.0
+Haryana,Ambala,"Patti Mehar, Ambala - HSPCB",85.0,6.0,18.0,88.0,119.0,136.0,34.0
+Haryana,Bahadurgarh,"Arya Nagar, Bahadurgarh - HSPCB",50.0,8.0,11.0,35.0,167.0,228.0,10.0
+Haryana,Ballabgarh,"Nathu Colony, Ballabgarh - HSPCB",38.0,4.0,20.0,5.0,320.0,159.0,1.0
+Haryana,Bhiwani,"H.B. Colony, Bhiwani - HSPCB",7.0,5.0,7.0,14.0,130.0,221.0,3.0
+Haryana,Charkhi Dadri,"Mini Secretariat, Charkhi Dadri - HSPCB",46.0,6.0,15.0,35.0,141.0,79.0,8.0
+Haryana,Dharuhera,"Municipal Corporation Office, Dharuhera -  HSPCB",31.0,15.0,54.0,42.0,193.0,244.0,7.0
+Haryana,Faridabad,"New Industrial Town, Faridabad - HSPCB",64.0,11.0,25.0,14.0,160.0,101.0,7.0
+Haryana,Faridabad,"Sector 11, Faridabad - HSPCB",57.0,6.0,31.0,6.0,159.0,152.0,10.0
+Haryana,Faridabad,"Sector 30, Faridabad - HSPCB",24.0,7.0,37.0,8.0,133.0,171.0,2.0
+Haryana,Fatehabad,"Huda Sector, Fatehabad - HSPCB",46.0,17.0,26.0,35.0,107.0,223.0,29.0
+Haryana,Gurugram,"NISE Gwal Pahari, Gurugram - IITM",43.0,,44.0,64.0,186.0,262.0,
+Haryana,Gurugram,"Sector-51, Gurugram - HSPCB",34.0,13.0,39.0,36.0,135.0,218.0,6.0
+Haryana,Gurugram,"Teri Gram, Gurugram - HSPCB",54.0,11.0,40.0,31.0,318.0,297.0,25.0
+Haryana,Gurugram,"Vikas Sadan, Gurugram - HSPCB",5.0,,9.0,23.0,170.0,307.0,15.0
+Haryana,Hisar,"Urban Estate-II, Hisar - HSPCB",48.0,12.0,29.0,46.0,190.0,230.0,12.0
+Haryana,Jind,"Police Lines, Jind - HSPCB",5.0,5.0,19.0,9.0,102.0,119.0,34.0
+Haryana,Kaithal,"Rishi Nagar, Kaithal - HSPCB",25.0,7.0,21.0,13.0,168.0,230.0,18.0
+Haryana,Karnal,"Sector-12, Karnal - HSPCB",25.0,8.0,15.0,12.0,119.0,117.0,6.0
+Haryana,Kurukshetra,"Sector-7, Kurukshetra - HSPCB",32.0,2.0,3.0,69.0,153.0,170.0,15.0
+Haryana,Mandikhera,"General Hospital, Mandikhera(Nuh) - HSPCB",44.0,23.0,43.0,61.0,78.0,99.0,33.0
+Haryana,Narnaul,"Shastri Nagar, Narnaul - HSPCB",52.0,14.0,43.0,59.0,140.0,147.0,10.0
+Haryana,Palwal,"Shyam Nagar, Palwal - HSPCB",59.0,3.0,11.0,31.0,88.0,61.0,23.0
+Haryana,Panchgaon,"Amity University, Panchgaon - IITM",40.0,4.0,18.0,72.0,160.0,298.0,
+Haryana,Panchkula,"Sector-6, Panchkula - HSPCB",37.0,,27.0,67.0,,106.0,11.0
+Haryana,Panipat,"Sector-18, Panipat - HSPCB",16.0,9.0,14.0,16.0,94.0,114.0,51.0
+Haryana,Rohtak,"MD University, Rohtak - HSPCB",37.0,,11.0,35.0,106.0,131.0,11.0
+Haryana,Sirsa,"F-Block, Sirsa - HSPCB",58.0,17.0,34.0,59.0,180.0,137.0,55.0
+Haryana,Sonipat,"Murthal, Sonipat - HSPCB",22.0,9.0,7.0,26.0,123.0,191.0,7.0
+Haryana,Yamuna Nagar,"Gobind Pura, Yamuna Nagar - HSPCB",19.0,7.0,28.0,63.0,157.0,187.0,11.0
+Himachal Pradesh,Baddi,"HIMUDA Complex Phase-1, Baddi - HPPCB",22.0,2.0,19.0,100.0,240.0,277.0,28.0
+Jammu and Kashmir,Pampore,"Khrew, Pampore - JKPCC",,,10.0,,112.0,102.0,7.0
+Jammu and Kashmir,Srinagar,"Khunmoh, Srinagar - JKPCC",,,41.0,,97.0,84.0,8.0
+Jammu and Kashmir,Srinagar,"Rajbagh, Srinagar - JKPCC",14.0,9.0,19.0,,103.0,201.0,3.0
+Jharkhand,Dhanbad,"Sardar Patel Nagar, Dhanbad - JSPCB",,,95.0,34.0,,,
+Jharkhand,Jorapokhar,"Tata Stadium, Jorapokhar - JSPCB",39.0,3.0,8.0,6.0,99.0,10.0,21.0
+Karnataka,Belgaum,"Ramteerth Nagar, Belgaum - KSPCB",31.0,,,20.0,,,
+Karnataka,Bengaluru,"BTM Layout, Bengaluru - CPCB",,2.0,19.0,18.0,109.0,56.0,14.0
+Karnataka,Bengaluru,"Bapuji Nagar, Bengaluru - KSPCB",21.0,2.0,28.0,31.0,30.0,20.0,22.0
+Karnataka,Bengaluru,"City Railway Station, Bengaluru - KSPCB",101.0,,,,,,
+Karnataka,Bengaluru,"Hebbal, Bengaluru - KSPCB",102.0,1.0,28.0,38.0,48.0,23.0,35.0
+Karnataka,Bengaluru,"Hombegowda Nagar, Bengaluru - KSPCB",16.0,1.0,24.0,43.0,45.0,29.0,12.0
+Karnataka,Bengaluru,"Jayanagar 5th Block, Bengaluru - KSPCB",37.0,3.0,20.0,13.0,53.0,35.0,9.0
+Karnataka,Bengaluru,"Jigani, Bengaluru - KSPCB",43.0,3.0,20.0,20.0,91.0,92.0,
+Karnataka,Bengaluru,"Peenya, Bengaluru - CPCB",39.0,3.0,29.0,26.0,,61.0,9.0
+Karnataka,Bengaluru,"RVCE-Mailasandra, Bengaluru - KSPCB",106.0,3.0,20.0,50.0,74.0,50.0,
+Karnataka,Bengaluru,"Sanegurava Halli, Bengaluru - KSPCB",21.0,,,,,,
+Karnataka,Bengaluru,"Silk Board, Bengaluru - KSPCB",29.0,,,,,,
+Karnataka,Chamarajanagar,"Urban, Chamarajanagar - KSPCB",27.0,2.0,30.0,38.0,48.0,34.0,5.0
+Karnataka,Chikkaballapur,"Chikkaballapur Rural, Chikkaballapur - KSPCB",15.0,1.0,4.0,20.0,32.0,23.0,16.0
+Karnataka,Chikkamagaluru,"Kalyana Nagara, Chikkamagaluru - KSPCB",68.0,2.0,21.0,20.0,36.0,21.0,6.0
+Karnataka,Davanagere,"Devaraj Urs Badavane, Davanagere - KSPCB",9.0,,,22.0,,,
+Karnataka,Dharwad,"Kalabhavan, Dharwad - KSPCB",38.0,6.0,23.0,29.0,91.0,60.0,10.0
+Karnataka,Gadag,"Panchal Nagar, Gadag - KSPCB",44.0,2.0,20.0,17.0,58.0,38.0,27.0
+Karnataka,Hassan,"B.Katihalli, Hassan - KSPCB",27.0,,,23.0,,,
+Karnataka,Hubballi,"Lingaraj Nagar, Hubballi - KSPCB",17.0,2.0,10.0,24.0,63.0,45.0,3.0
+Karnataka,Kalaburagi,"Lal Bahadur Shastri Nagar, Kalaburagi - KSPCB",23.0,,,54.0,,,
+Karnataka,Kalaburagi,"Mahatma Basaveswar Colony, Kalaburgi - KSPCB",36.0,2.0,15.0,14.0,40.0,29.0,4.0
+Karnataka,Karwar,"KHB Colony, Karwar - KSPCB",,1.0,10.0,,113.0,111.0,
+Karnataka,Kolar,"Tamaka Ind. Area, Kolar - KSPCB",61.0,2.0,10.0,23.0,70.0,73.0,13.0
+Karnataka,Koppal,"Diwator Nagar, Koppal - KSPCB",12.0,5.0,31.0,26.0,91.0,67.0,
+Karnataka,Madikeri,"Stuart Hill, Madikeri - KSPCB",29.0,0.0,2.0,2.0,55.0,48.0,7.0
+Karnataka,Mangalore,"Kadri, Mangalore - KSPCB",25.0,2.0,8.0,32.0,94.0,83.0,8.0
+Karnataka,Mysuru,"Hebbal 1st Stage, Mysuru - KSPCB",20.0,9.0,34.0,134.0,76.0,39.0,8.0
+Karnataka,Ramanagara,"Vijay Nagar, Ramanagara - KSPCB",31.0,,,25.0,59.0,39.0,14.0
+Karnataka,Shivamogga,"Vinoba Nagara, Shivamogga - KSPCB",21.0,3.0,21.0,73.0,52.0,33.0,6.0
+Karnataka,Udupi,"Brahmagiri, Udupi - KSPCB",27.0,2.0,12.0,26.0,43.0,35.0,9.0
+Karnataka,Yadgir,"Collector Office, Yadgir - KSPCB",22.0,0.0,6.0,15.0,104.0,97.0,11.0
+Kerala,Eloor,"Udyogamandal, Eloor - Kerala PCB",20.0,0.0,5.0,18.0,30.0,29.0,1.0
+Kerala,Kannur,"Thavakkara, Kannur - Kerala PCB",35.0,2.0,15.0,27.0,70.0,66.0,0.0
+Kerala,Thiruvananthapuram,"Kariavattom, Thiruvananthapuram - Kerala PCB",28.0,0.0,6.0,31.0,120.0,52.0,4.0
+Kerala,Thiruvananthapuram,"Plammoodu, Thiruvananthapuram - Kerala PCB",28.0,1.0,4.0,20.0,91.0,46.0,20.0
+Kerala,Thrissur,"Corporation Ground, Thrissur - Kerala PCB",21.0,0.0,8.0,29.0,50.0,49.0,0.0
+Ladakh,Leh,"Skara Yokma, Leh - LPCC",1.0,,,39.0,52.0,30.0,16.0
+Madhya Pradesh,Bhopal,"Idgah Hills, Bhopal - MPPCB",12.0,1.0,18.0,106.0,113.0,107.0,10.0
+Madhya Pradesh,Bhopal,"Paryavaran Parisar, Bhopal - MPPCB",47.0,4.0,44.0,76.0,144.0,178.0,4.0
+Madhya Pradesh,Bhopal,"T T Nagar, Bhopal - MPPCB",44.0,6.0,36.0,144.0,134.0,112.0,22.0
+Madhya Pradesh,Damoh,"Shrivastav Colony, Damoh - MPPCB",18.0,,5.0,,112.0,165.0,29.0
+Madhya Pradesh,Dewas,"Bhopal Chauraha, Dewas - MPPCB",39.0,13.0,151.0,22.0,104.0,78.0,22.0
+Madhya Pradesh,Gwalior,"City Center, Gwalior - MPPCB",38.0,6.0,104.0,61.0,117.0,144.0,36.0
+Madhya Pradesh,Gwalior,"Deen Dayal Nagar, Gwalior - MPPCB",50.0,10.0,56.0,109.0,160.0,214.0,14.0
+Madhya Pradesh,Gwalior,"Maharaj Bada, Gwalior - MPPCB",45.0,5.0,51.0,66.0,171.0,84.0,
+Madhya Pradesh,Indore,"Airport Area, Indore - IMC",51.0,0.0,16.0,15.0,,,18.0
+Madhya Pradesh,Indore,"Chhoti Gwaltoli, Indore - MPPCB",81.0,17.0,66.0,171.0,111.0,86.0,28.0
+Madhya Pradesh,Indore,"Maguda Nagar, Indore - IMC",48.0,,4.0,13.0,49.0,53.0,14.0
+Madhya Pradesh,Indore,"Regional Park, Indore - IMC",12.0,0.0,2.0,6.0,64.0,43.0,12.0
+Madhya Pradesh,Indore,"Residency Area, Indore - IMC",30.0,0.0,11.0,13.0,57.0,55.0,5.0
+Madhya Pradesh,Jabalpur,"Govindh Bhavan Colony, Jabalpur - JMC",24.0,2.0,17.0,142.0,77.0,63.0,4.0
+Madhya Pradesh,Jabalpur,"Gupteshwar, Jabalpur - JMC",82.0,2.0,19.0,28.0,108.0,124.0,17.0
+Madhya Pradesh,Jabalpur,"Marhatal, Jabalpur - MPPCB",37.0,8.0,92.0,63.0,132.0,167.0,14.0
+Madhya Pradesh,Jabalpur,"Suhagi, Jabalpur - JMC",63.0,3.0,62.0,71.0,93.0,123.0,6.0
+Madhya Pradesh,Katni,"Gole Bazar, Katni - MPPCB",29.0,5.0,37.0,117.0,134.0,167.0,19.0
+Madhya Pradesh,Maihar,"Sahilara, Maihar - KJS Cements",21.0,,14.0,,60.0,37.0,9.0
+Madhya Pradesh,Mandideep,"Sector-D Industrial Area, Mandideep - MPPCB",35.0,4.0,78.0,62.0,158.0,192.0,58.0
+Madhya Pradesh,Pithampur,"Sector-2 Industrial Area, Pithampur - MPPCB",51.0,12.0,27.0,96.0,169.0,188.0,39.0
+Madhya Pradesh,Ratlam,"Shasthri Nagar, Ratlam - IPCA Lab",,,78.0,,77.0,81.0,13.0
+Madhya Pradesh,Sagar,"Civil Lines, Sagar - MPPCB",27.0,4.0,28.0,118.0,97.0,186.0,4.0
+Madhya Pradesh,Sagar,"Deen Dayal Nagar, Sagar - MPPCB",10.0,,30.0,,61.0,67.0,4.0
+Madhya Pradesh,Satna,"Bandhavgar Colony, Satna - Birla Cement",25.0,,13.0,42.0,70.0,50.0,11.0
+Madhya Pradesh,Singrauli,"Suryakiran Bhawan NCL, Singrauli - MPPCB",97.0,4.0,61.0,41.0,144.0,118.0,94.0
+Madhya Pradesh,Ujjain,"Mahashweta Nagar, Ujjain - MPPCB",22.0,10.0,49.0,152.0,133.0,178.0,9.0
+Maharashtra,Ahmednagar,"Tarakpur, Ahmednagar - MPCB",30.0,3.0,9.0,47.0,89.0,76.0,6.0
+Maharashtra,Akola,"Ramdaspeth, Akola - MPCB",32.0,8.0,27.0,48.0,72.0,50.0,14.0
+Maharashtra,Ambernath,"Chinchpada, Ambernath - MPCB",20.0,1.0,7.0,81.0,98.0,50.0,29.0
+Maharashtra,Amravati,"Shivneri Colony, Amravati - MPCB",24.0,4.0,14.0,40.0,79.0,46.0,11.0
+Maharashtra,Amravati,"Shri Shivaji Science College, Amravati - MPCB",45.0,2.0,15.0,70.0,116.0,65.0,13.0
+Maharashtra,Aurangabad,"MIDC Chilkalthana, Aurangabad - MPCB",27.0,1.0,23.0,58.0,80.0,77.0,8.0
+Maharashtra,Aurangabad,"More Chowk Waluj, Aurangabad - MPCB",77.0,10.0,18.0,98.0,54.0,52.0,2.0
+Maharashtra,Aurangabad,"Rachnakar Colony, Aurangabad - MPCB",44.0,2.0,41.0,42.0,86.0,67.0,2.0
+Maharashtra,Badlapur,"Katrap, Badlapur - MPCB",24.0,,22.0,23.0,118.0,136.0,4.0
+Maharashtra,Beed,"Bir, Beed - MPCB",32.0,4.0,36.0,58.0,72.0,65.0,18.0
+Maharashtra,Belapur,"CBD Belapur, Belapur - MPCB",14.0,1.0,60.0,31.0,129.0,104.0,15.0
+Maharashtra,Bhiwandi,"Gokul Nagar, Bhiwandi - MPCB",28.0,9.0,26.0,23.0,89.0,76.0,7.0
+Maharashtra,Boisar,"Khaira, Boisar - MPCB",25.0,6.0,21.0,32.0,81.0,60.0,7.0
+Maharashtra,Chandrapur,"Chauhan Colony, Chandrapur - MPCB",8.0,3.0,15.0,46.0,73.0,60.0,15.0
+Maharashtra,Chandrapur,"MIDC Khutala, Chandrapur - MPCB",40.0,3.0,14.0,40.0,122.0,154.0,14.0
+Maharashtra,Dhule,"Deopur, Dhule - MPCB",10.0,1.0,44.0,35.0,84.0,76.0,2.0
+Maharashtra,Dombivli,"Kalu Nagar, Dombivli - MPCB",37.0,15.0,23.0,16.0,94.0,100.0,31.0
+Maharashtra,Hingoli,"Ashta Vinayak Nagar, Hingoli - MPCB",16.0,3.0,18.0,108.0,38.0,41.0,11.0
+Maharashtra,Jalgaon,"Prabhat Colony, Jalgaon - MPCB",16.0,2.0,20.0,68.0,80.0,81.0,8.0
+Maharashtra,Jalna,"Old MIDC, Jalna - MPCB",23.0,4.0,31.0,73.0,80.0,59.0,13.0
+Maharashtra,Kalyan,"Khadakpada, Kalyan - MPCB",,1.0,37.0,8.0,102.0,69.0,
+Maharashtra,Kalyan,"Pimpleshwar Mandir, Kalyan - MPCB",12.0,,,30.0,,,
+Maharashtra,Kalyan,"Tilak Nagar, Kalyan-MPCB",,11.0,47.0,43.0,,,17.0
+Maharashtra,Kolhapur,"Shivaji University, Kolhapur - MPCB",29.0,3.0,54.0,61.0,81.0,72.0,4.0
+Maharashtra,Kolhapur,"Sinchan Bhavan, Kolhapur - MPCB",10.0,14.0,43.0,35.0,91.0,76.0,4.0
+Maharashtra,Latur,"Sawe Wadi, Latur - MPCB",24.0,5.0,17.0,27.0,58.0,57.0,6.0
+Maharashtra,Mahad,"Kamble Tarf Birwadi, Mahad - MPCB",9.0,8.0,19.0,23.0,128.0,117.0,17.0
+Maharashtra,Malegaon,"Mahesh Nagar, Malegaon - MPCB",25.0,1.0,,46.0,145.0,114.0,4.0
+Maharashtra,Mira-Bhayandar,"Bhayandar West, Mira-Bhayandar - MPCB",33.0,,11.0,23.0,109.0,60.0,6.0
+Maharashtra,Mumbai,"Bandra Kurla Complex, Mumbai - IITM",28.0,4.0,51.0,25.0,130.0,152.0,25.0
+Maharashtra,Mumbai,"Bandra Kurla Complex, Mumbai - MPCB",23.0,3.0,77.0,40.0,121.0,87.0,4.0
+Maharashtra,Mumbai,"Borivali East, Mumbai - IITM",35.0,4.0,33.0,47.0,100.0,101.0,
+Maharashtra,Mumbai,"Borivali East, Mumbai - MPCB",6.0,2.0,10.0,,66.0,62.0,13.0
+Maharashtra,Mumbai,"Byculla, Mumbai - BMC",21.0,12.0,54.0,31.0,93.0,88.0,2.0
+Maharashtra,Mumbai,"Chakala-Andheri East, Mumbai - IITM",25.0,14.0,56.0,48.0,107.0,103.0,8.0
+Maharashtra,Mumbai,"Chembur, Mumbai - MPCB",82.0,7.0,48.0,62.0,97.0,80.0,7.0
+Maharashtra,Mumbai,"Colaba, Mumbai - MPCB",24.0,3.0,35.0,19.0,89.0,73.0,21.0
+Maharashtra,Mumbai,"Deonar, Mumbai - IITM",31.0,13.0,46.0,47.0,112.0,118.0,5.0
+Maharashtra,Mumbai,"Ghatkopar, Mumbai - BMC",8.0,6.0,16.0,28.0,117.0,156.0,4.0
+Maharashtra,Mumbai,"Kandivali West, Mumbai - BMC",14.0,2.0,60.0,23.0,80.0,83.0,4.0
+Maharashtra,Mumbai,"Kherwadi_Bandra East, Mumbai - MPCB",30.0,6.0,14.0,12.0,113.0,96.0,3.0
+Maharashtra,Mumbai,"Khindipada-Bhandup West, Mumbai - IITM",35.0,4.0,41.0,36.0,112.0,72.0,10.0
+Maharashtra,Mumbai,"Kurla, Mumbai - MPCB",,0.0,10.0,29.0,,83.0,39.0
+Maharashtra,Mumbai,"Malad West, Mumbai - IITM",32.0,5.0,36.0,48.0,136.0,115.0,41.0
+Maharashtra,Mumbai,"Mazgaon, Mumbai - IITM",36.0,12.0,86.0,88.0,130.0,84.0,8.0
+Maharashtra,Mumbai,"Mindspace-Malad West, Mumbai - MPCB",15.0,7.0,35.0,18.0,117.0,106.0,21.0
+Maharashtra,Mumbai,"Navy Nagar-Colaba, Mumbai - IITM",50.0,7.0,59.0,54.0,152.0,195.0,18.0
+Maharashtra,Mumbai,"Powai, Mumbai - MPCB",,0.0,12.0,9.0,84.0,49.0,14.0
+Maharashtra,Mumbai,"Sewri, Mumbai - BMC",12.0,12.0,60.0,41.0,89.0,107.0,5.0
+Maharashtra,Mumbai,"Shivaji Nagar, Mumbai - BMC",18.0,9.0,35.0,34.0,127.0,107.0,8.0
+Maharashtra,Mumbai,"Siddharth Nagar-Worli, Mumbai - IITM",37.0,5.0,43.0,15.0,128.0,61.0,
+Maharashtra,Mumbai,"Sion, Mumbai - MPCB",11.0,3.0,48.0,,111.0,93.0,5.0
+Maharashtra,Mumbai,"Worli, Mumbai - MPCB",55.0,,,35.0,,,
+Maharashtra,Nagpur,"Ambazari, Nagpur - MPCB",22.0,4.0,28.0,61.0,84.0,85.0,30.0
+Maharashtra,Nagpur,"Mahal, Nagpur - MPCB",67.0,6.0,28.0,22.0,119.0,130.0,64.0
+Maharashtra,Nagpur,"Opp GPO Civil Lines, Nagpur - MPCB",19.0,4.0,36.0,49.0,94.0,98.0,36.0
+Maharashtra,Nagpur,"Ram Nagar, Nagpur - MPCB",25.0,3.0,23.0,45.0,102.0,132.0,30.0
+Maharashtra,Nanded,"Sneh Nagar, Nanded - MPCB",23.0,8.0,13.0,60.0,98.0,,11.0
+Maharashtra,Nashik,"Gangapur Road, Nashik - MPCB",50.0,4.0,49.0,91.0,177.0,171.0,3.0
+Maharashtra,Nashik,"Hirawadi, Nashik - MPCB",40.0,3.0,8.0,21.0,117.0,92.0,15.0
+Maharashtra,Nashik,"MIDC Ambad, Nashik - MPCB",8.0,3.0,26.0,42.0,125.0,111.0,7.0
+Maharashtra,Nashik,"Pandav Nagari, Nashik - MPCB",15.0,3.0,16.0,38.0,99.0,86.0,4.0
+Maharashtra,Navi Mumbai,"Kopripada-Vashi, Navi Mumbai - MPCB",15.0,7.0,30.0,14.0,88.0,82.0,10.0
+Maharashtra,Navi Mumbai,"Mahape, Navi Mumbai - MPCB",,1.0,43.0,10.0,83.0,51.0,4.0
+Maharashtra,Navi Mumbai,"Nerul, Navi Mumbai - MPCB",,2.0,15.0,,,86.0,
+Maharashtra,Navi Mumbai,"Sanpada, Navi Mumbai - MPCB",28.0,15.0,24.0,37.0,74.0,51.0,14.0
+Maharashtra,Navi Mumbai,"Sector-2E Kalamboli, Navi Mumbai - MPCB",12.0,17.0,16.0,28.0,94.0,61.0,4.0
+Maharashtra,Navi Mumbai,"Tondare-Taloja, Navi Mumbai - MPCB",32.0,8.0,19.0,14.0,103.0,81.0,2.0
+Maharashtra,Parbhani,"Masoom Colony, Parbhani - MPCB",12.0,3.0,14.0,73.0,82.0,58.0,12.0
+Maharashtra,Pimpri-Chinchwad,"Bhosari, Pimpri-Chinchwad - IITM",36.0,,78.0,29.0,215.0,241.0,
+Maharashtra,Pimpri-Chinchwad,"Bhumkar Nagar, Pimpri-Chinchwad - IITM",45.0,,148.0,47.0,276.0,242.0,
+Maharashtra,Pimpri-Chinchwad,"Gavalinagar, Pimpri Chinchwad - MPCB",30.0,17.0,89.0,44.0,174.0,205.0,3.0
+Maharashtra,Pimpri-Chinchwad,"Park Street Wakad, Pimpri Chinchwad - MPCB",38.0,,91.0,45.0,143.0,128.0,
+Maharashtra,Pimpri-Chinchwad,"Savta Mali Nagar, Pimpri-Chinchwad - IITM",28.0,,83.0,36.0,167.0,173.0,
+Maharashtra,Pimpri-Chinchwad,"Thergaon, Pimpri Chinchwad - MPCB",32.0,10.0,89.0,73.0,127.0,222.0,1.0
+Maharashtra,Pimpri-Chinchwad,"Transport Nagar-Nigdi, Pimpri-Chinchwad - IITM",58.0,,117.0,30.0,147.0,147.0,
+Maharashtra,Pune,"Dhankawadi, Pune - IITM",35.0,,39.0,,173.0,194.0,
+Maharashtra,Pune,"Hadapsar, Pune - IITM",73.0,,78.0,35.0,200.0,191.0,
+Maharashtra,Pune,"Katraj Dairy, Pune - MPCB",45.0,6.0,56.0,32.0,114.0,64.0,3.0
+Maharashtra,Pune,"Mhada Colony, Pune - IITM",39.0,,47.0,39.0,164.0,173.0,
+Maharashtra,Pune,"Panchawati_Pashan, Pune - IITM",11.0,,34.0,58.0,138.0,195.0,
+Maharashtra,Pune,"Revenue Colony-Shivajinagar, Pune - IITM",,,86.0,40.0,237.0,222.0,21.0
+Maharashtra,Pune,"Savitribai Phule Pune University, Pune - MPCB",16.0,16.0,57.0,81.0,138.0,126.0,5.0
+Maharashtra,Sangli,"Vijay Nagar, Sangli - MPCB",24.0,15.0,45.0,51.0,102.0,100.0,8.0
+Maharashtra,Satara,"Koyana Nagar, Satara - MPCB",30.0,5.0,52.0,91.0,66.0,73.0,7.0
+Maharashtra,Solapur,"Dnyaneshwar Nagar, Solapur - MPCB",14.0,4.0,26.0,40.0,98.0,82.0,4.0
+Maharashtra,Solapur,"Railway Lines, Solapur - MPCB (Formerly know as Solapur, Solapur - MPCB)",43.0,5.0,53.0,80.0,78.0,56.0,11.0
+Maharashtra,Solapur,"Ratandeep Housing Society, Solapur - MPCB",28.0,7.0,35.0,29.0,87.0,56.0,6.0
+Maharashtra,Thane,"Kasarvadavali, Thane - MPCB",26.0,7.0,44.0,37.0,108.0,81.0,12.0
+Maharashtra,Thane,"Upvan Fort, Thane - MPCB",27.0,,,36.0,,,
+Maharashtra,Ulhasnagar,"Sidhi Vinayak Nagar, Ulhasnagar - MPCB",15.0,5.0,41.0,52.0,111.0,90.0,22.0
+Maharashtra,Ulhasnagar,"Vithalwadi, Ulhasnagar - MPCB",22.0,2.0,1.0,60.0,100.0,66.0,5.0
+Maharashtra,Vasai,"Golani Naka, Vasai-MPCB",101.0,3.0,47.0,3.0,111.0,58.0,
+Maharashtra,Vasai,"Mulgaon, Vasai-MPCB",29.0,10.0,26.0,80.0,65.0,71.0,7.0
+Maharashtra,Virar,"Bolinj, Virar - MPCB",35.0,4.0,37.0,6.0,68.0,59.0,3.0
+Meghalaya,Byrnihat,"15th Mile-Nongthymmai, Byrnihat -Meghalaya PCB",3.0,0.0,,,71.0,25.0,3.0
+Meghalaya,Shillong,"Lumpyngngad, Shillong - Meghalaya PCB",23.0,0.0,0.0,26.0,,,13.0
+Mizoram,Aizawl,"Sikulpuikawn, Aizawl - Mizoram PCB",3.0,0.0,0.0,3.0,26.0,,9.0
+Nagaland,Kohima,"PWD Junction, Kohima - NPCB",5.0,,,0.0,,1.0,64.0
+Odisha,Angul,"Hakimapada, Angul - OSPCB",68.0,6.0,61.0,126.0,94.0,93.0,48.0
+Odisha,Balasore,"Kalidaspur, Balasore - OSPCB",42.0,5.0,10.0,42.0,70.0,63.0,16.0
+Odisha,Barbil,"Forest Office, Barbil - OSPCB",60.0,3.0,21.0,45.0,63.0,46.0,19.0
+Odisha,Baripada,"Meher Colony, Baripada - OSPCB",10.0,2.0,20.0,74.0,88.0,62.0,8.0
+Odisha,Bhubaneswar,"Lingraj Mandir, Bhubaneswar - OSPCB",17.0,3.0,16.0,46.0,65.0,59.0,8.0
+Odisha,Bileipada,"Tata Township, Bileipada - OSPCB",38.0,9.0,15.0,5.0,189.0,183.0,5.0
+Odisha,Brajrajnagar,"GM Office, Brajrajnagar - OSPCB",65.0,11.0,14.0,42.0,80.0,71.0,18.0
+Odisha,Byasanagar,"Ferro Chrome Colony, Byasanagar - OSPCB",39.0,3.0,17.0,41.0,71.0,73.0,10.0
+Odisha,Cuttack,"CDA Area, Cuttack - OSPCB",24.0,3.0,17.0,60.0,57.0,40.0,20.0
+Odisha,Keonjhar,"Jagamohanpur, Keonjhar - OSPCB",63.0,9.0,14.0,10.0,67.0,36.0,11.0
+Odisha,Nayagarh,"Dabuna, Nayagarh - OSPCB",26.0,9.0,9.0,27.0,117.0,70.0,5.0
+Odisha,Paradeep,"Nua Sandhakuda, Paradeep - OSPCB",70.0,5.0,14.0,23.0,58.0,55.0,19.0
+Odisha,Rairangpur,"Divisional Forest Office, Rairangpur - OSPCB",34.0,3.0,7.0,22.0,59.0,41.0,13.0
+Odisha,Rourkela,"Fertilizer Township, Rourkela - OSPCB",43.0,,11.0,,56.0,55.0,12.0
+Odisha,Rourkela,"Raghunathpali, Rourkela - OSPCB",40.0,,15.0,9.0,99.0,98.0,7.0
+Odisha,Rourkela,"Sector-2, Rourkela - OSPCB",13.0,,19.0,,42.0,40.0,
+Odisha,Suakati,"OMC Colony, Suakati - OSPCB",24.0,10.0,10.0,44.0,72.0,64.0,9.0
+Odisha,Talcher,"Talcher Coalfields,Talcher - OSPCB",22.0,4.0,14.0,24.0,145.0,142.0,36.0
+Odisha,Tensa,"Barsua Iron Ore Mines, Tensa - OSPCB",40.0,5.0,13.0,30.0,80.0,41.0,28.0
+Puducherry,Puducherry,"Jawahar Nagar, Puducherry - PPCC",32.0,2.0,17.0,20.0,12.0,6.0,8.0
+Punjab,Amritsar,"Golden Temple, Amritsar - PPCB",68.0,3.0,16.0,14.0,152.0,147.0,27.0
+Punjab,Bathinda,"Hardev Nagar, Bathinda - PPCB",3.0,,32.0,,47.0,61.0,4.0
+Punjab,Jalandhar,"Civil Line, Jalandhar - PPCB",80.0,6.0,52.0,51.0,170.0,212.0,21.0
+Punjab,Khanna,"Kalal Majra, Khanna - PPCB",63.0,6.0,23.0,28.0,159.0,284.0,10.0
+Punjab,Ludhiana,"Punjab Agricultural University, Ludhiana - PPCB",49.0,4.0,19.0,38.0,131.0,194.0,18.0
+Punjab,Mandi Gobindgarh,"RIMT University, Mandi Gobindgarh - PPCB",57.0,5.0,20.0,56.0,173.0,261.0,
+Punjab,Patiala,"Model Town, Patiala - PPCB",39.0,6.0,16.0,94.0,122.0,81.0,40.0
+Punjab,Rupnagar,"Ratanpura, Rupnagar - Ambuja Cements",29.0,,27.0,,47.0,42.0,7.0
+Rajasthan,Ajmer,"Civil Lines,  Ajmer - RSPCB",62.0,2.0,45.0,67.0,87.0,90.0,9.0
+Rajasthan,Alwar,"Moti Doongri, Alwar - RSPCB",67.0,10.0,83.0,44.0,113.0,158.0,22.0
+Rajasthan,Alwar,"Vigyan Nagar, Alwar - RSPCB",33.0,2.0,29.0,54.0,122.0,171.0,8.0
+Rajasthan,Banswara,"Rati Talai, Banswara - RSPCB",23.0,3.0,35.0,120.0,104.0,88.0,7.0
+Rajasthan,Baran,"Bamboliya, Baran - RSPCB",15.0,7.0,66.0,142.0,131.0,132.0,13.0
+Rajasthan,Barmer,"Railway Colony, Barmer - RSPCB",19.0,2.0,28.0,89.0,99.0,76.0,9.0
+Rajasthan,Bharatpur,"Krishna Nagar, Bharatpur - RSPCB",47.0,12.0,46.0,80.0,156.0,129.0,5.0
+Rajasthan,Bhilwara,"Pratap Nagar, Bhilwara - RSPCB",14.0,14.0,65.0,109.0,127.0,122.0,22.0
+Rajasthan,Bhiwadi,"RIICO Ind. Area III, Bhiwadi - RSPCB",55.0,10.0,46.0,47.0,190.0,233.0,9.0
+Rajasthan,Bhiwadi,"Vasundhara Nagar_UIT, Bhiwadi - RSPCB",31.0,12.0,47.0,114.0,170.0,177.0,12.0
+Rajasthan,Bikaner,"MM Ground, Bikaner - RSPCB",55.0,13.0,87.0,82.0,239.0,192.0,5.0
+Rajasthan,Bundi,"New Colony, Bundi - RSPCB",31.0,,90.0,88.0,124.0,106.0,7.0
+Rajasthan,Chittorgarh,"Shastri Nagar, Chittorgarh - RSPCB",34.0,,58.0,97.0,172.0,196.0,22.0
+Rajasthan,Churu,"Subash Chowk, Churu - RSPCB",19.0,5.0,47.0,116.0,163.0,123.0,13.0
+Rajasthan,Dausa,"Khatikan Mohalla, Dausa - RSPCB",55.0,10.0,74.0,63.0,130.0,104.0,6.0
+Rajasthan,Deeg,"Shyopura, Deeg-RSPCB",13.0,5.0,25.0,46.0,77.0,68.0,7.0
+Rajasthan,Dholpur,"Raja Ganj, Dholpur - RSPCB",40.0,10.0,27.0,49.0,83.0,82.0,7.0
+Rajasthan,Dungarpur,"Bhoiwada, Dungarpur - RSPCB",27.0,6.0,28.0,100.0,86.0,96.0,5.0
+Rajasthan,Hanumangarh,"Housing Board, Hanumangarh - RSPCB",38.0,12.0,32.0,78.0,124.0,97.0,8.0
+Rajasthan,Jaipur,"Adarsh Nagar, Jaipur - RSPCB",33.0,10.0,80.0,84.0,127.0,135.0,26.0
+Rajasthan,Jaipur,"Mansarovar Sector-12, Jaipur - RSPCB",39.0,11.0,68.0,72.0,198.0,210.0,19.0
+Rajasthan,Jaipur,"Police Commissionerate, Jaipur - RSPCB",40.0,30.0,61.0,50.0,144.0,125.0,28.0
+Rajasthan,Jaipur,"RIICO Sitapura, Jaipur - RSPCB",96.0,21.0,113.0,75.0,219.0,174.0,8.0
+Rajasthan,Jaipur,"Sector-2 Murlipura, Jaipur - RSPCB",77.0,3.0,81.0,91.0,182.0,159.0,33.0
+Rajasthan,Jaipur,"Shastri Nagar, Jaipur - RSPCB",42.0,14.0,49.0,79.0,115.0,176.0,27.0
+Rajasthan,Jaisalmer,"Sadar Bazar, Jaisalmer - RSPCB",20.0,16.0,86.0,94.0,189.0,158.0,4.0
+Rajasthan,Jalore,"Mudtra Sili, Jalore - RSPCB",28.0,7.0,57.0,112.0,140.0,106.0,8.0
+Rajasthan,Jhalawar,"Rajlaxmi Nagar, Jhalawar - RSPCB",19.0,11.0,60.0,127.0,151.0,206.0,12.0
+Rajasthan,Jhunjhunu,"Indra Nagar, Jhunjhunu - RSPCB",27.0,10.0,43.0,130.0,137.0,171.0,7.0
+Rajasthan,Jodhpur,"Collectorate, Jodhpur - RSPCB",42.0,12.0,30.0,90.0,140.0,125.0,7.0
+Rajasthan,Jodhpur,"Digari Kalan, Jodhpur - RSPCB",32.0,4.0,37.0,80.0,154.0,139.0,5.0
+Rajasthan,Jodhpur,"Jhalamand, Jodhpur - RSPCB",21.0,13.0,42.0,93.0,128.0,111.0,7.0
+Rajasthan,Jodhpur,"Mandor, Jodhpur - RSPCB",21.0,2.0,27.0,87.0,103.0,82.0,6.0
+Rajasthan,Jodhpur,"Samrat Ashok Udhyan, Jodhpur - RSPCB",22.0,5.0,69.0,153.0,137.0,127.0,7.0
+Rajasthan,Karauli,"Satyawati Vihar, Karauli - RSPCB",1.0,31.0,66.0,83.0,131.0,124.0,6.0
+Rajasthan,Kota,"Dhanmandi, Kota - RSPCB",33.0,4.0,30.0,124.0,134.0,138.0,27.0
+Rajasthan,Kota,"Nayapura, Kota - RSPCB",16.0,3.0,34.0,140.0,152.0,130.0,21.0
+Rajasthan,Kota,"Shrinath Puram, Kota - RSPCB",34.0,7.0,24.0,37.0,124.0,184.0,13.0
+Rajasthan,Kotputli,"Govt ITI, Kotputli-RSPCB",21.0,5.0,53.0,124.0,,22.0,8.0
+Rajasthan,Nagaur,"Karni Colony, Nagaur - RSPCB",23.0,9.0,47.0,96.0,193.0,149.0,10.0
+Rajasthan,Pali,"Indira Colony Vistar, Pali - RSPCB",42.0,11.0,30.0,51.0,125.0,96.0,9.0
+Rajasthan,Pratapgarh,"Pragati Nagar, Pratapgarh - RSPCB",35.0,10.0,30.0,107.0,103.0,126.0,23.0
+Rajasthan,Rajsamand,"Dhoinda, Rajsamand - RSPCB",31.0,21.0,32.0,126.0,,,9.0
+Rajasthan,Sawai Madhopur,"Sahu Nagar, Sawai Madhopur - RSPCB",23.0,,44.0,125.0,138.0,129.0,6.0
+Rajasthan,Sikar,"Radhakishan Pura, Sikar - RSPCB",25.0,20.0,70.0,116.0,258.0,237.0,8.0
+Rajasthan,Sirohi,"Vedhaynath Colony, Sirohi - RSPCB",17.0,3.0,36.0,69.0,115.0,70.0,11.0
+Rajasthan,Sri Ganganagar,"Old City, Sri Ganganagar - RSPCB",48.0,11.0,68.0,71.0,138.0,73.0,7.0
+Rajasthan,Tonk,"Shastri Nagar, Tonk - RSPCB",24.0,9.0,45.0,100.0,177.0,208.0,4.0
+Rajasthan,Udaipur,"Ashok Nagar, Udaipur - RSPCB",35.0,4.0,15.0,85.0,141.0,202.0,7.0
+Sikkim,Gangtok,"Zero Point GICI, Gangtok - SSPCB",6.0,2.0,8.0,3.0,33.0,33.0,1.0
+Tamil Nadu,Chennai,"Arumbakkam, Chennai - TNPCB",,2.0,20.0,,36.0,18.0,2.0
+Tamil Nadu,Chennai,"Kodungaiyur, Chennai - TNPCB",52.0,2.0,14.0,31.0,21.0,19.0,6.0
+Tamil Nadu,Chennai,"Manali Village, Chennai - TNPCB",33.0,1.0,22.0,29.0,19.0,14.0,12.0
+Tamil Nadu,Chennai,"Manali, Chennai - CPCB",26.0,,,8.0,,,
+Tamil Nadu,Chennai,"Perungudi, Chennai - TNPCB",28.0,4.0,14.0,18.0,19.0,15.0,2.0
+Tamil Nadu,Chennai,"Royapuram, Chennai - TNPCB",30.0,4.0,13.0,26.0,24.0,19.0,3.0
+Tamil Nadu,Coimbatore,"SIDCO Kurichi, Coimbatore - TNPCB",36.0,,,19.0,,,
+Tamil Nadu,Cuddalore,"Semmandalam, Cuddalore - TNPCB",,5.0,0.0,,20.0,,
+Tamil Nadu,Gummidipoondi,"Anthoni Pillai Nagar, Gummidipoondi - TNPCB",,6.0,24.0,,88.0,120.0,12.0
+Tamil Nadu,Thoothukudi,"Meelavittan, Thoothukudi - TNPCB",31.0,,16.0,30.0,42.0,,3.0
+Telangana,Hyderabad,"Bollaram Industrial Area, Hyderabad - TSPCB",44.0,0.0,11.0,30.0,51.0,34.0,6.0
+Telangana,Hyderabad,"Central University, Hyderabad - TSPCB",20.0,2.0,12.0,15.0,86.0,40.0,13.0
+Telangana,Hyderabad,"ECIL Kapra, Hyderabad - TSPCB",23.0,3.0,11.0,24.0,65.0,47.0,9.0
+Telangana,Hyderabad,"ICRISAT Patancheru, Hyderabad - TSPCB",12.0,2.0,20.0,20.0,57.0,45.0,6.0
+Telangana,Hyderabad,"IDA Pashamylaram, Hyderabad - TSPCB",19.0,2.0,15.0,14.0,68.0,63.0,9.0
+Telangana,Hyderabad,"IITH Kandi, Hyderabad - TSPCB",28.0,4.0,10.0,16.0,72.0,43.0,11.0
+Telangana,Hyderabad,"Kokapet, Hyderabad - TSPCB",29.0,3.0,13.0,33.0,72.0,50.0,8.0
+Telangana,Hyderabad,"Kompally Municipal Office, Hyderabad - TSPCB",33.0,3.0,16.0,25.0,65.0,35.0,9.0
+Telangana,Hyderabad,"Nacharam_TSIIC IALA, Hyderabad - TSPCB",43.0,5.0,14.0,28.0,79.0,54.0,12.0
+Telangana,Hyderabad,"New Malakpet, Hyderabad - TSPCB",32.0,4.0,15.0,35.0,61.0,50.0,9.0
+Telangana,Hyderabad,"Ramachandrapuram, Hyderabad - TSPCB",30.0,3.0,12.0,28.0,64.0,38.0,12.0
+Telangana,Hyderabad,"Sanathnagar, Hyderabad - TSPCB",8.0,,33.0,18.0,,56.0,2.0
+Telangana,Hyderabad,"Somajiguda, Hyderabad - TSPCB",30.0,5.0,23.0,30.0,59.0,50.0,12.0
+Telangana,Hyderabad,"Zoo Park, Hyderabad - TSPCB",20.0,2.0,9.0,12.0,89.0,67.0,1.0
+Tripura,Agartala,"Bardowali, Agartala - Tripura SPCB",43.0,,12.0,5.0,64.0,36.0,24.0
+Uttar Pradesh,Agra,"Manoharpur, Agra - UPPCB",16.0,2.0,31.0,6.0,111.0,89.0,16.0
+Uttar Pradesh,Agra,"Rohta, Agra - UPPCB",40.0,5.0,13.0,15.0,123.0,52.0,22.0
+Uttar Pradesh,Agra,"Sanjay Palace, Agra - UPPCB",31.0,,,10.0,,,
+Uttar Pradesh,Agra,"Sector-3B Avas Vikas Colony, Agra - UPPCB",6.0,7.0,35.0,12.0,116.0,61.0,26.0
+Uttar Pradesh,Agra,"Shahjahan Garden, Agra - UPPCB",47.0,1.0,20.0,34.0,120.0,77.0,58.0
+Uttar Pradesh,Agra,"Shastripuram, Agra - UPPCB",6.0,3.0,13.0,4.0,85.0,50.0,36.0
+Uttar Pradesh,Anpara,"ATP Colony, Anpara - UPPCB",32.0,2.0,38.0,14.0,121.0,181.0,20.0
+Uttar Pradesh,Baghpat,"Sardar Patel Inter College, Baghpat - UPPCB",52.0,4.0,57.0,65.0,164.0,172.0,23.0
+Uttar Pradesh,Baraut,"Nagar Palika Parishad, Baraut - UPPCB",131.0,,63.0,48.0,130.0,191.0,21.0
+Uttar Pradesh,Bareilly,"Civil Lines, Bareilly - UPPCB",53.0,0.0,6.0,1.0,67.0,60.0,15.0
+Uttar Pradesh,Bareilly,"Rajendra Nagar, Bareilly - UPPCB",16.0,1.0,10.0,8.0,123.0,62.0,9.0
+Uttar Pradesh,Bulandshahr,"Yamunapuram, Bulandshahr - UPPCB",22.0,11.0,87.0,122.0,157.0,190.0,9.0
+Uttar Pradesh,Fatehpur Sikri,"Dadupura, Fatehpur Sikri - UPPCB",14.0,,,,62.0,52.0,
+Uttar Pradesh,Firozabad,"Nagla Bhau, Firozabad - UPPCB",29.0,,17.0,12.0,93.0,114.0,33.0
+Uttar Pradesh,Firozabad,"Vibhab Nagar, Firozabad - UPPCB",40.0,12.0,27.0,1.0,93.0,84.0,8.0
+Uttar Pradesh,Gajraula,"Rajanpur, Gajraula - UPPCB",45.0,2.0,19.0,45.0,136.0,117.0,18.0
+Uttar Pradesh,Ghaziabad,"Dasna Dehat, Ghaziabad-UPPCB",67.0,,36.0,43.0,154.0,214.0,
+Uttar Pradesh,Ghaziabad,"Govindpuram, Ghaziabad - UPPCB",40.0,3.0,44.0,123.0,148.0,249.0,18.0
+Uttar Pradesh,Ghaziabad,"Indirapuram, Ghaziabad - UPPCB",40.0,14.0,93.0,30.0,130.0,113.0,23.0
+Uttar Pradesh,Ghaziabad,"Loni, Ghaziabad - UPPCB",59.0,5.0,78.0,136.0,113.0,164.0,8.0
+Uttar Pradesh,Ghaziabad,"New Tehsil-Loni, Ghaziabad-UPPCB",45.0,,27.0,43.0,135.0,204.0,16.0
+Uttar Pradesh,Ghaziabad,"Sanjay Nagar, Ghaziabad - UPPCB",42.0,11.0,64.0,94.0,119.0,147.0,17.0
+Uttar Pradesh,Ghaziabad,"Vasundhara, Ghaziabad - UPPCB",40.0,12.0,110.0,79.0,110.0,167.0,21.0
+Uttar Pradesh,Ghaziabad,"Ved Vihar-Loni, Ghaziabad - UPPCB",38.0,,,32.0,191.0,336.0,5.0
+Uttar Pradesh,Ghaziabad,"Wave City, Ghaziabad - UPPCB",101.0,,31.0,62.0,150.0,253.0,40.0
+Uttar Pradesh,Gorakhpur,"Madan Mohan Malaviya University of Technology, Gorakhpur - UPPCB",7.0,1.0,11.0,11.0,139.0,158.0,57.0
+Uttar Pradesh,Greater Noida,"Gaur Yamuna City, Greater Noida-UPPCB",41.0,1.0,,144.0,135.0,185.0,2.0
+Uttar Pradesh,Greater Noida,"Gautam Buddha University, Greater Noida-UPPCB",40.0,12.0,48.0,149.0,188.0,275.0,8.0
+Uttar Pradesh,Greater Noida,"Ghodi Bachheda, Greater Noida-UPPCB",45.0,,,163.0,182.0,134.0,4.0
+Uttar Pradesh,Greater Noida,"Knowledge Park - V, Greater Noida - UPPCB",17.0,12.0,74.0,108.0,125.0,187.0,19.0
+Uttar Pradesh,Greater Noida,"Knowledge Park-III, Greater Noida - UPPCB",15.0,4.0,20.0,7.0,153.0,,6.0
+Uttar Pradesh,Greater Noida,"Rauni, Greater Noida-UPPCB",37.0,17.0,60.0,91.0,139.0,149.0,7.0
+Uttar Pradesh,Greater Noida,"Shiv Nadar University, Greater Noida-UPPCB",47.0,14.0,59.0,155.0,172.0,240.0,26.0
+Uttar Pradesh,Hapur,"Anand Vihar, Hapur - UPPCB",112.0,6.0,29.0,16.0,122.0,104.0,16.0
+Uttar Pradesh,Jhansi,"Shivaji Nagar, Jhansi - UPPCB",15.0,4.0,6.0,17.0,76.0,51.0,31.0
+Uttar Pradesh,Kanpur,"FTI Kidwai Nagar, Kanpur - UPPCB",37.0,4.0,25.0,13.0,134.0,87.0,34.0
+Uttar Pradesh,Kanpur,"NSI Kalyanpur, Kanpur - UPPCB",31.0,2.0,22.0,17.0,120.0,81.0,28.0
+Uttar Pradesh,Kanpur,"Nehru Nagar, Kanpur - UPPCB",59.0,,52.0,13.0,107.0,158.0,9.0
+Uttar Pradesh,Khora,"Prashant Garden, Khora - UPPCB",5.0,7.0,60.0,127.0,116.0,165.0,18.0
+Uttar Pradesh,Khurja,"Kalindi Kunj, Khurja - UPPCB",30.0,2.0,13.0,7.0,138.0,170.0,10.0
+Uttar Pradesh,Lucknow,"B R Ambedkar University, Lucknow - UPPCB",17.0,4.0,14.0,10.0,114.0,,21.0
+Uttar Pradesh,Lucknow,"Gomti Nagar, Lucknow - UPPCB",37.0,,8.0,38.0,106.0,199.0,15.0
+Uttar Pradesh,Lucknow,"Kendriya Vidyalaya, Lucknow - CPCB",51.0,14.0,35.0,60.0,139.0,224.0,4.0
+Uttar Pradesh,Lucknow,"Kukrail Picnic Spot-1, Lucknow - UPPCB",17.0,,,37.0,,,
+Uttar Pradesh,Lucknow,"Lalbagh, Lucknow - CPCB",25.0,15.0,13.0,74.0,191.0,198.0,6.0
+Uttar Pradesh,Lucknow,"Talkatora District Industries Center, Lucknow - CPCB",67.0,13.0,27.0,37.0,124.0,160.0,5.0
+Uttar Pradesh,Mathura,"Pali Dungra, Mathura - UPPCB",18.0,3.0,25.0,42.0,87.0,76.0,19.0
+Uttar Pradesh,Meerut,"Ganga Nagar, Meerut - UPPCB",49.0,9.0,63.0,162.0,151.0,277.0,24.0
+Uttar Pradesh,Meerut,"Jai Bhim Nagar, Meerut - UPPCB",66.0,9.0,54.0,122.0,141.0,202.0,7.0
+Uttar Pradesh,Meerut,"MIET College, Meerut - UPPCB",50.0,6.0,33.0,49.0,153.0,145.0,16.0
+Uttar Pradesh,Meerut,"Pallavpuram Phase 2, Meerut - UPPCB",32.0,12.0,80.0,78.0,127.0,207.0,24.0
+Uttar Pradesh,Meerut,"Sector-4C Shatabdi Nagar, Meerut-UPPCB",38.0,14.0,53.0,176.0,191.0,256.0,55.0
+Uttar Pradesh,Moradabad,"Buddhi Vihar, Moradabad - UPPCB",10.0,5.0,29.0,57.0,119.0,98.0,9.0
+Uttar Pradesh,Moradabad,"Eco Herbal Park, Moradabad - UPPCB",27.0,11.0,45.0,76.0,122.0,193.0,11.0
+Uttar Pradesh,Moradabad,"Employment Office, Moradabad - UPPCB",13.0,3.0,24.0,29.0,109.0,120.0,44.0
+Uttar Pradesh,Moradabad,"Jigar Colony, Moradabad - UPPCB",40.0,6.0,25.0,19.0,116.0,71.0,29.0
+Uttar Pradesh,Moradabad,"Kashiram Nagar, Moradabad - UPPCB",42.0,4.0,25.0,15.0,110.0,120.0,20.0
+Uttar Pradesh,Moradabad,"Transport Nagar, Moradabad - UPPCB",41.0,5.0,24.0,8.0,,,26.0
+Uttar Pradesh,Muzaffarnagar,"Budhana Mod Khanjahanpur, Muzaffarnagar-UPPCB",50.0,,24.0,100.0,105.0,195.0,18.0
+Uttar Pradesh,Muzaffarnagar,"New Mandi, Muzaffarnagar - UPPCB",52.0,4.0,53.0,141.0,139.0,207.0,24.0
+Uttar Pradesh,Noida,"Sector-1, Noida - UPPCB",42.0,7.0,16.0,98.0,,,9.0
+Uttar Pradesh,Noida,"Sector-110, Noida-UPPCB",45.0,,30.0,25.0,149.0,72.0,33.0
+Uttar Pradesh,Noida,"Sector-116, Noida - UPPCB",56.0,14.0,101.0,70.0,78.0,116.0,15.0
+Uttar Pradesh,Noida,"Sector-125, Noida - UPPCB",12.0,5.0,29.0,89.0,121.0,178.0,8.0
+Uttar Pradesh,Noida,"Sector-143, Noida-UPPCB",31.0,,,134.0,,,
+Uttar Pradesh,Noida,"Sector-150, Noida-UPPCB",1.0,,47.0,56.0,118.0,163.0,17.0
+Uttar Pradesh,Noida,"Sector-39, Noida-UPPCB",87.0,,58.0,27.0,138.0,232.0,24.0
+Uttar Pradesh,Noida,"Sector-62, Noida - IITM",34.0,,31.0,56.0,220.0,323.0,
+Uttar Pradesh,Prayagraj,"Jhunsi, Prayagraj - UPPCB",45.0,6.0,6.0,39.0,92.0,68.0,50.0
+Uttar Pradesh,Prayagraj,"Motilal Nehru NIT, Prayagraj - UPPCB",11.0,8.0,12.0,42.0,85.0,78.0,35.0
+Uttar Pradesh,Prayagraj,"Nagar Nigam, Prayagraj - UPPCB",31.0,9.0,5.0,12.0,78.0,55.0,25.0
+Uttar Pradesh,Raebareli,"Anand Nagar, Raebareli - UPPCB",43.0,,21.0,84.0,93.0,133.0,12.0
+Uttar Pradesh,Raebareli,"Indira Nagar, Raebareli - NTPC Unchahar",76.0,13.0,43.0,71.0,109.0,103.0,14.0
+Uttar Pradesh,Shamli,"New Tehsil, Shamli - UPPCB",,3.0,50.0,45.0,121.0,153.0,9.0
+Uttar Pradesh,Varanasi,"Ardhali Bazar, Varanasi - UPPCB",45.0,,50.0,11.0,108.0,122.0,34.0
+Uttar Pradesh,Varanasi,"Bhelupur, Varanasi - UPPCB",13.0,1.0,17.0,11.0,153.0,141.0,30.0
+Uttar Pradesh,Varanasi,"IESD Banaras Hindu University, Varanasi - UPPCB",12.0,0.0,14.0,10.0,142.0,,43.0
+Uttar Pradesh,Varanasi,"Maldahiya, Varanasi - UPPCB",24.0,1.0,15.0,7.0,,156.0,29.0
+Uttar Pradesh,Vrindavan,"Chhatikara, Vrindavan - UPPCB",86.0,4.0,48.0,67.0,104.0,83.0,19.0
+Uttar Pradesh,Vrindavan,"Omex Eternity, Vrindavan - UPPCB",19.0,9.0,27.0,17.0,75.0,64.0,19.0
+Uttarakhand,Dehradun,"Doon University, Dehradun - UKPCB",17.0,,10.0,29.0,56.0,57.0,2.0
+Uttarakhand,Kashipur,"Govt. Girls Inter College, Kashipur - UKPCB",,,,8.0,,,
+Uttarakhand,Rishikesh,"Shivaji Nagar, Rishikesh - UKPCB",45.0,7.0,8.0,44.0,59.0,64.0,3.0
+West Bengal,Asansol,"Asansol Court Area, Asansol - WBPCB",29.0,5.0,28.0,41.0,91.0,95.0,13.0
+West Bengal,Asansol,"Evelyn Lodge, Asansol - WBPCB",41.0,8.0,14.0,48.0,60.0,76.0,12.0
+West Bengal,Asansol,"Mahabir Colliery, Asansol - WBPCB",40.0,11.0,5.0,14.0,65.0,91.0,14.0
+West Bengal,Asansol,"Trivenidevi Bhalotia College, Asansol - WBPCB",54.0,5.0,30.0,23.0,62.0,57.0,10.0
+West Bengal,Barrackpore,"SVSPA Campus, Barrackpore - WBPCB",72.0,12.0,18.0,46.0,48.0,42.0,19.0
+West Bengal,Durgapur,"Mahishkapur Road_B-Zone, Durgapur - WBPCB",50.0,1.0,9.0,44.0,37.0,36.0,7.0
+West Bengal,Durgapur,"PCBL Residential Complex, Durgapur - WBPCB",46.0,16.0,71.0,58.0,49.0,37.0,20.0
+West Bengal,Durgapur,"Womens College_City Center, Durgapur - WBPCB",35.0,4.0,21.0,40.0,61.0,46.0,18.0
+West Bengal,Haldia,"Priyambada Housing Estate, Haldia - WBPCB",31.0,6.0,15.0,18.0,80.0,59.0,12.0
+West Bengal,Howrah,"Belur Math, Howrah - WBPCB",18.0,7.0,40.0,56.0,76.0,61.0,12.0
+West Bengal,Howrah,"Botanical Garden, Howrah - WBPCB",34.0,2.0,45.0,38.0,83.0,72.0,11.0
+West Bengal,Howrah,"Dasnagar, Howrah - WBPCB",58.0,6.0,12.0,70.0,70.0,46.0,21.0
+West Bengal,Howrah,"Ghusuri, Howrah - WBPCB",21.0,,,19.0,,,
+West Bengal,Howrah,"Padmapukur, Howrah - WBPCB",68.0,7.0,42.0,47.0,72.0,51.0,10.0
+West Bengal,Kolkata,"Ballygunge, Kolkata - WBPCB",26.0,9.0,48.0,42.0,67.0,52.0,6.0
+West Bengal,Kolkata,"Bidhannagar, Kolkata - WBPCB",55.0,7.0,22.0,56.0,48.0,28.0,8.0
+West Bengal,Kolkata,"Fort William, Kolkata - WBPCB",23.0,9.0,21.0,49.0,60.0,53.0,11.0
+West Bengal,Kolkata,"Jadavpur, Kolkata - WBPCB",23.0,12.0,30.0,33.0,63.0,57.0,6.0
+West Bengal,Kolkata,"Rabindra Bharati University, Kolkata - WBPCB",31.0,8.0,33.0,63.0,72.0,57.0,9.0
+West Bengal,Kolkata,"Rabindra Sarobar, Kolkata - WBPCB",35.0,8.0,41.0,52.0,44.0,38.0,5.0
+West Bengal,Kolkata,"Victoria, Kolkata - WBPCB",52.0,4.0,12.0,60.0,75.0,66.0,19.0
+West Bengal,Siliguri,"Ward-32 Bapupara, Siliguri - WBPCB",26.0,14.0,63.0,13.0,86.0,55.0,13.0
