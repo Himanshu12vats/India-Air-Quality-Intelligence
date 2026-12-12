@@ -87,7 +87,7 @@ The dashboard contains four analytical pages.
 - State and city pollution summary.
 
 ### Page 4 – Pollution Compliance & Station Details
-- PM2.5 and PM10 reference-limit exceedance analysis.
+- PM2.5 and PM10 reference-limit exceedance analysis & Station-level pollution analysis to highlight locations requiring further investigation.
 - State-wise exceedance comparison.
 - PM2.5 reading status distribution.
 - Detailed station-level analysis.
