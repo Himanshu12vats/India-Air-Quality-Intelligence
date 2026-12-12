@@ -129,6 +129,23 @@ The selected reference limits are used for analytical screening and should not b
 
 The dataset is a single-time snapshot; therefore, this project does not claim historical trends, long-term pollution predictions, or measured pollution reduction.
 
+## 📁 Project Structure
+
+```text
+India-Air-Quality-Intelligence/
+├── 01_data_inspection.py
+├── AQI_Dashboard.pbix
+├── Dashboard_Walkthrough.mp4
+├── Page_1_Overview.png
+├── Page_2_Pollutant_Analysis.png
+├── Page_3_State_City.png
+├── Page_4_Compliance.png
+├── README.md
+├── air_quality.db
+├── air_quality_analysis_queries.sql
+├── air_quality_cleaned.csv
+├── air_quality_raw.csv
+└── air_quality_wide.csv
 ## Author
 
 **Himanshu Vats**
